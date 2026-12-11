@@ -1773,7 +1773,7 @@
       } else {
         clearInterval(cdTimer); typeToken++;
         swapView('view-home');
-        document.title = 'Petal Post — Send flowers that never wilt';
+        document.title = 'Send Virtual Flowers & Love Notes Online, Free | Petal Post';
         growHero();
         observeReveals($('#view-home'));
         Wall.show('home');

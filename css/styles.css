@@ -714,6 +714,12 @@ p { margin: 0; }
 @media (max-width: 340px) { .brand span { display: none; } }
 .wall-peek { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; padding: 12px; border-radius: 14px; background: var(--blush-2); color: var(--rose-deep); font-weight: 600; font-size: .9rem; text-decoration: none; text-align: center; }
 .wall-peek:hover { background: var(--blush); }
+.faq-list { display: grid; gap: 10px; max-width: 760px; }
+.faq-list details { border: 1px solid var(--line); border-radius: 18px; background: var(--paper); padding: 14px 18px; }
+.faq-list summary { cursor: pointer; font-weight: 600; }
+.faq-list p { margin: 10px 0 0; color: var(--muted); }
+.coffee { display: block; margin-top: 14px; text-align: center; font-size: .85rem; color: var(--muted); text-decoration: none; }
+.coffee:hover, .coffee:focus-visible { color: var(--rose-deep); text-decoration: underline; }
 
 /* ---------- photos ---------- */
 .photo-field { margin: 4px 0 16px; }
