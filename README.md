@@ -48,6 +48,10 @@ Your person sees a sealed envelope with their name on it. They tap the seal, pet
 
 Your note lives only in the link. The wall stores first names and flowers, and only if you opt in.
 
+## Support
+
+Petal Post is free. If it made someone smile, you can [buy me a coffee](https://buymeacoffee.com/codemitvishal) ☕
+
 Made by Vishal Singh.
 
 

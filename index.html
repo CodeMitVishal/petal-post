@@ -5,18 +5,43 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Petal Post — Send flowers that never wilt</title>
-  <meta name="description" content="Build a bouquet, write a note and send it as a link. Your person opens an envelope and watches their flowers bloom.">
+  <title>Send Virtual Flowers &amp; Love Notes Online, Free | Petal Post</title>
+  <meta name="description" content="Send virtual flowers and a love note for free. Build a digital bouquet from 87 flowers, share one link, and watch it bloom on their screen. No sign-up.">
+  <link rel="canonical" href="https://codemitvishal.github.io/petal-post/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Petal Post">
+  <meta property="og:url" content="https://codemitvishal.github.io/petal-post/">
   <meta property="og:title" content="Someone sent you flowers 💐">
   <meta property="og:description" content="Open your Petal Post bouquet — it blooms right on your screen.">
+  <meta property="og:image" content="https://codemitvishal.github.io/petal-post/media/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A digital bouquet of roses, tulips and daisies in a pink arch, next to the words Send flowers that never wilt">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Petal Post",
+    "url": "https://codemitvishal.github.io/petal-post/",
+    "description": "Send virtual flowers and a love note for free: build a digital bouquet, share one link, and watch it bloom on their screen.",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "image": "https://codemitvishal.github.io/petal-post/media/og-image.jpg",
+    "author": { "@type": "Person", "name": "Vishal Singh" }
+  }
+  </script>
   <meta name="theme-color" content="#FBF5EE">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Cg fill='%23E0455F'%3E%3Ccircle r='12' cy='-14'/%3E%3Ccircle r='12' cy='-14' transform='rotate(72)'/%3E%3Ccircle r='12' cy='-14' transform='rotate(144)'/%3E%3Ccircle r='12' cy='-14' transform='rotate(216)'/%3E%3Ccircle r='12' cy='-14' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='8' fill='%23F4B63F'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=25">
-  <link rel="stylesheet" href="css/motion.css?v=25">
+  <link rel="stylesheet" href="css/styles.css?v=26">
+  <link rel="stylesheet" href="css/motion.css?v=26">
 </head>
 <body>
   <canvas id="petals" aria-hidden="true"></canvas>
@@ -114,13 +139,39 @@
         </div>
       </section>
 
+      <section class="wrap block faq" aria-labelledby="faq-h">
+        <div class="block-head" data-reveal><h2 id="faq-h">Questions people ask</h2></div>
+        <div class="faq-list">
+          <details>
+            <summary>Can I send virtual flowers for free?</summary>
+            <p>Yes. Petal Post is free, with no sign-up and no app to install. Build a digital bouquet, add a note and share one link.</p>
+          </details>
+          <details>
+            <summary>How do I send flowers to someone far away?</summary>
+            <p>Make your bouquet here, then send the link on WhatsApp, by email or in any chat. They open it on their phone and watch the flowers bloom, stem by stem.</p>
+          </details>
+          <details>
+            <summary>Can I send a love note with the flowers?</summary>
+            <p>Yes. Add their name and a note of up to 280 characters, or tap “Inspire me” for ideas. You can pin a photo to it and choose the day it opens.</p>
+          </details>
+          <details>
+            <summary>Which occasions is it for?</summary>
+            <p>Love and anniversaries, birthdays, thank you, I'm sorry, get well soon, congratulations, thinking of you, or just because. Each one comes with a ready-made bouquet and note.</p>
+          </details>
+          <details>
+            <summary>Is my note private?</summary>
+            <p>Your note lives only inside the link, never on a server. Anyone who has the link can open it.</p>
+          </details>
+        </div>
+      </section>
+
       <section class="wrap final-cta" data-reveal>
         <h2>Someone is waiting for flowers.</h2>
         <a href="#/create" class="btn btn-primary" data-new>Start a bouquet</a>
       </section>
 
       <footer class="foot wrap">
-        <p>Made with petals and patience · <a href="https://github.com/CodeMitVishal/petal-post">Source on GitHub</a></p>
+        <p>Made with petals and patience · <a href="https://buymeacoffee.com/codemitvishal" target="_blank" rel="noopener">☕ Buy me a coffee</a> · <a href="https://github.com/CodeMitVishal/petal-post">Source on GitHub</a></p>
       </footer>
     </section>
 
@@ -315,6 +366,7 @@
               </div>
               <a href="#/wall" class="wall-peek" id="wallPeek" hidden><span class="live-dot" aria-hidden="true"></span>See who else is sending flowers on the flower wall →</a>
               <p class="hint small">Your note is stored only inside this link. Anyone who has the link can open it.</p>
+              <a class="coffee" href="https://buymeacoffee.com/codemitvishal" target="_blank" rel="noopener">☕ Petal Post is free. If it made you smile, buy me a coffee.</a>
             </div>
           </div>
 
@@ -404,9 +456,9 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/config.js?v=25"></script>
-  <script src="js/flowers.js?v=25"></script>
-  <script src="js/app.js?v=25"></script>
-  <script src="js/motion.js?v=25"></script>
+  <script src="js/config.js?v=26"></script>
+  <script src="js/flowers.js?v=26"></script>
+  <script src="js/app.js?v=26"></script>
+  <script src="js/motion.js?v=26"></script>
 </body>
 </html>
